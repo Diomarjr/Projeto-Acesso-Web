@@ -1,0 +1,76 @@
+:root {font-size:100%}
+body {overflow-wrap:anywhere}
+.mast {border-bottom:1px solid var(--border);background:var(--bg)}
+.controls,.panel-head {display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.tiles {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.25rem}
+.tile, dialog fieldset,.lesson fieldset {background:var(--bg);border:1px solid var(--border);padding:clamp(1rem,3vw,2rem);border-radius:1rem;min-width:0}
+.tile h2,.tile h3 {margin-top:.3rem}.tile h2 {font-size:1.45rem}
+.tile+.tile,.lesson,.post,#experiencia,#carrinho {margin-top:1.4rem}.tiles>.tile {margin:0}
+button,select,input {font:inherit}
+button {background:#13588d;color:white;border:2px solid transparent;border-radius:.6rem;font-weight:700;padding:.52rem .88rem;min-height:2.75rem;line-height:1.35;white-space:normal}
+button:disabled {opacity:.65;cursor:default}button[aria-pressed=true]{outline:2px solid currentColor;outline-offset:-5px}
+label {display:block;margin:.55rem 0;font-weight:600}
+input:not([type=checkbox]):not([type=radio]),select {display:block;max-width:100%;width:100%;padding:.55rem;border:1px solid #627688;border-radius:.4rem;background:var(--bg);color:var(--ink)}
+input[type=checkbox],input[type=radio]{width:1.15em;height:1.15em;vertical-align:middle}
+:focus-visible {outline:3px solid #a84900!important;outline-offset:3px;box-shadow:0 0 0 3px white}
+[hidden]{display:none!important}
+details {margin:.85rem 0}summary {cursor:pointer;text-decoration:underline;padding:.35rem 0}
+dialog {color:var(--ink);background:var(--bg);border:1px solid var(--border);border-radius:1rem;padding:1.2rem;max-width:min(36rem,96vw);width:96vw;max-height:90vh;max-height:90dvh;overflow:auto}
+dialog::backdrop {background:#081f30a8}.panel-head{justify-content:space-between}.panel-head h2{margin:0}
+dialog fieldset {margin:.8rem 0}legend {font-weight:700}.produto-icone {font-size:3rem}
+.error {color:#922020;display:block;font-weight:bold}.site-footer a {color:white}.site-footer {padding:2rem 0}
+main [tabindex="-1"] {scroll-margin-top:1rem}.aw-links a{text-decoration:underline!important}
+.aw-spacing body,.aw-spacing body * {line-height:1.65!important;letter-spacing:.06em!important;word-spacing:.12em!important}
+.aw-motion * {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){html,html *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.aw-motion{scroll-behavior:auto}
+.aw-contrast {--bg:#101820;--ink:#fff;--muted:#fff;--border:#fff;--primary:#ffec83}
+.aw-contrast body :where(main,header,footer,dialog,fieldset,article,section,nav,div,p,span,strong,h1,h2,h3,em,label,summary,figcaption,button,select,input,a,small,legend,output,li):not([role="img"],[role="img"] *) {color:white!important;background-color:#101820!important;background-image:none!important;border-color:white!important}
+
+.aw-contrast a,.aw-contrast button{color:#ffec83!important;text-decoration:underline}
+.aw-contrast :focus-visible{outline-color:#ffe756!important}
+@media(max-width:52rem){.hero-grid,.split,.card-grid,.needs-grid{grid-template-columns:1fr!important}.container{padding-inline:1rem}.hero{padding-block:3rem}.hero-art{max-width:100%}.art-content{min-width:0}.section{padding-block:2.5rem}}
+@media(max-width:34rem){.hero-art{padding:.5rem}.hero-grid{gap:1rem}.art-content{padding:1rem}.art-sidebar{width:2rem;padding:.5rem}.art-row{flex-wrap:wrap}.art-float{position:static}.controls>*{max-width:100%}}
+.site-footer p {color:#e6f0f8}
+.skip-link {max-width:calc(100vw - 30px);top:0;transform:translateY(-120%)}
+.skip-link:focus {transform:none}
+
+/* Keep the tool reachable while reserving room above keyboard and anchor targets. */
+html {scroll-padding-block-start:calc(var(--mast-height, 5rem) + .6rem)}
+.mast {position:sticky;inset-block-start:0;z-index:40;background:var(--bg);box-shadow:0 2px 10px #123b6010}
+.mast .container {display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding-block:.55rem;container-type:inline-size}
+.mast .brand {min-width:0;text-decoration:none}
+.access-key {display:inline-flex;align-items:center;justify-content:center;gap:.5rem;max-width:100%;min-height:44px;border-radius:2rem;padding:.5em 1em;background:#104c7a}
+.access-key:hover, .access-key:focus-visible {background:#093858}
+.access-key svg {flex:none}
+@container (max-width:31em) {
+  .mast .brand-mark {display:none}
+  .access-key {padding:.48em .7em}
+}
+@container (max-width:23em) {
+  .mast .brand-mark {display:grid;width:1.55em;height:1.55em;border-radius:.4em}
+  .mast .brand>span:last-child {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .access-key svg {display:none}
+}
+.portal-nav {background:var(--surface,#f3f8fc);border-bottom:1px solid var(--border)}
+.portal-nav ul {display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;list-style:none;margin:0;padding:.5rem 0}
+.portal-nav li {min-width:0;max-width:100%}
+.portal-nav a {display:flex;align-items:center;min-height:44px;padding:.4rem .85rem;border-radius:.4rem;color:var(--ink);text-decoration:none;font-weight:600}
+.portal-nav a:hover,.portal-nav a:focus-visible {text-decoration:underline;text-underline-offset:.2em}
+.portal-nav a[aria-current="page"] {background:#deecf8;color:#104c7a;box-shadow:inset 0 -3px currentColor}
+.skip-link {z-index:100}
+#painel {padding:clamp(.9rem,3vw,1.5rem);box-shadow:0 1rem 4rem #0a29454d}
+#painel .panel-head {border-bottom:1px solid var(--border);padding-bottom:.8rem}
+#painel .panel-head h2 {font-size:1.55rem}
+#painel fieldset {padding:.7rem 1rem 1rem;background:var(--surface,#f3f8fc)}
+#painel input {accent-color:#16568d}
+#painel label:has(input[type=checkbox]) {display:flex;align-items:center;gap:.6rem;min-height:44px;cursor:pointer}
+#painel input[type=checkbox] {flex:none}
+.font-adjust {display:flex;align-items:center;gap:.75rem;margin-bottom:.3rem}
+.font-adjust output {min-width:3.1em;text-align:center;font-weight:700}
+#painel .controls {gap:.5rem}
+@media (forced-colors:active) {button,:focus-visible{border:2px solid ButtonText}a[aria-current]{border-color:LinkText}}
+body {overflow-x:visible}
+.font-adjust {flex-wrap:wrap;gap:.35rem}
+.font-adjust button {padding-inline:.55em}
+
