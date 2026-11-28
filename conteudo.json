@@ -1,0 +1,106 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": "natureza.inclusiva",
+      "name": "Natureza para todos",
+      "initials": "NI",
+      "location": "Serra do Mar · Brasil",
+      "visual": "mountain",
+      "alt": "Montanhas verdes em camadas sob um céu azul-claro, com um sol dourado no horizonte.",
+      "text": "A beleza da natureza também merece ser acessível. 🌿 Uma boa descrição de imagem ajuda mais pessoas a participar da conversa.",
+      "likes": 128
+    },
+    {
+      "id": 2,
+      "user": "acessoweb.oficial",
+      "name": "Equipe AcessoWeb",
+      "initials": "AW",
+      "location": "Laboratório de inclusão digital",
+      "visual": "city",
+      "alt": "Ilustração de uma cidade com edifícios, árvores e caminhos em tons de azul e verde.",
+      "text": "Acessibilidade não é detalhe: é parte da experiência. Você já testou navegar só com o teclado? 💙",
+      "likes": 86
+    },
+    {
+      "id": 3,
+      "user": "design.para.todos",
+      "name": "Design para todos",
+      "initials": "DT",
+      "location": "Comunidade criativa",
+      "visual": "sunset",
+      "alt": "Paisagem com sol alaranjado, céu em degradê rosa e lilás e colinas ao fundo.",
+      "text": "Contraste, legibilidade e descrições de imagens fazem diferença no dia a dia. ✨",
+      "likes": 214
+    }
+  ],
+  "aulas": [
+    {
+      "title": "O que é acessibilidade digital?",
+      "body": "A acessibilidade digital busca permitir que pessoas com diferentes capacidades percebam, compreendam, naveguem e interajam com conteúdos e serviços digitais.",
+      "question": "Qual é o objetivo da acessibilidade digital?",
+      "answers": [
+        "Permitir o uso por diferentes pessoas",
+        "Usar somente imagens",
+        "Eliminar o uso do teclado"
+      ],
+      "correct": 0
+    },
+    {
+      "title": "Navegação por teclado",
+      "body": "Links, botões e formulários devem funcionar com teclado. O foco visível ajuda a identificar onde a interação está acontecendo.",
+      "question": "O que ajuda a localizar o elemento selecionado?",
+      "answers": [
+        "Um foco visível",
+        "Uma animação constante",
+        "Um texto sem rótulo"
+      ],
+      "correct": 0
+    },
+    {
+      "title": "Conteúdo multimídia",
+      "body": "Legendas e transcrições oferecem alternativas ao áudio. Imagens informativas precisam de descrições textuais adequadas ao contexto.",
+      "question": "Qual recurso ajuda a compreender vídeos sem ouvir o áudio?",
+      "answers": [
+        "Legendas",
+        "Som mais alto",
+        "Apenas cores"
+      ],
+      "correct": 0
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "name": "Fone de ouvido",
+      "price": 129.9,
+      "category": "Tecnologia",
+      "symbol": "🎧",
+      "desc": "Fone acolchoado para uso cotidiano."
+    },
+    {
+      "id": 2,
+      "name": "Livro digital",
+      "price": 39.9,
+      "category": "Educação",
+      "symbol": "📖",
+      "desc": "Material digital com texto ajustável."
+    },
+    {
+      "id": 3,
+      "name": "Teclado compacto",
+      "price": 189.9,
+      "category": "Tecnologia",
+      "symbol": "⌨️",
+      "desc": "Teclado para computador."
+    },
+    {
+      "id": 4,
+      "name": "Garrafa reutilizável",
+      "price": 49.9,
+      "category": "Casa",
+      "symbol": "💧",
+      "desc": "Garrafa de uso diário."
+    }
+  ]
+}
